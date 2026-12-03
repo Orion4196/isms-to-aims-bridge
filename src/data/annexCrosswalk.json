@@ -1,0 +1,729 @@
+[
+  {
+    "id": "A.2.2",
+    "domain42001": "A.2",
+    "domainTitle42001": "Policies related to AI",
+    "control42001Id": "A.2.2",
+    "control42001Title": "AI policy",
+    "control27001Ids": "5.1",
+    "control27001Theme": "Policies for information security",
+    "badge": "Extended Scope",
+    "summary": "Documented AI policy defining leadership commitment, AI principles, and governance boundaries.",
+    "what27001GivesYou": [
+      "Existing Information Security Policy approval, distribution, and acknowledgment workflow (5.1).",
+      "Policy hierarchy linking top-level principles to domain-specific standards."
+    ],
+    "whatYouMustAddFor42001": [
+      "Articulate AI-specific commitments: fairness, transparency, explainability, human oversight, and safety.",
+      "Specify organizational AI roles (provider/producer/customer) and acceptable vs. prohibited AI use cases.",
+      "Ensure the AI policy is tailored to internal/external context and applicable AI regulations."
+    ],
+    "annexBGuidanceRef": "Annex B.2.2",
+    "annexBGuidanceNotes": "Annex B.2.2 emphasizes tailoring the AI policy to the organization's role in the AI lifecycle, defining principles for responsible development and use, and providing actionable direction for AI objectives."
+  },
+  {
+    "id": "A.2.3",
+    "domain42001": "A.2",
+    "domainTitle42001": "Policies related to AI",
+    "control42001Id": "A.2.3",
+    "control42001Title": "Alignment with other organizational policies",
+    "control27001Ids": "5.1",
+    "control27001Theme": "Policies for information security",
+    "badge": "Direct Parallel",
+    "summary": "Ensure the AI policy harmonizes with existing security, privacy, HR, IP, and ethics policies.",
+    "what27001GivesYou": [
+      "Cross-policy governance review mechanism ensuring security policies align with legal, privacy, and HR standards."
+    ],
+    "whatYouMustAddFor42001": [
+      "Explicitly cross-reference Information Security, Data Privacy (GDPR/27701), Procurement, Intellectual Property, and Acceptable Use policies so AI requirements do not conflict."
+    ],
+    "annexBGuidanceRef": "Annex B.2.3",
+    "annexBGuidanceNotes": "Annex B.2.3 advises mapping intersections between AI policies and data protection, cybersecurity, intellectual property, and corporate ethics policies to eliminate contradictions."
+  },
+  {
+    "id": "A.2.4",
+    "domain42001": "A.2",
+    "domainTitle42001": "Policies related to AI",
+    "control42001Id": "A.2.4",
+    "control42001Title": "Review of the AI policy",
+    "control27001Ids": "5.1",
+    "control27001Theme": "Policies for information security",
+    "badge": "Direct Parallel",
+    "summary": "Review the AI policy at planned intervals or upon significant AI technology/regulatory changes.",
+    "what27001GivesYou": [
+      "Annual policy review calendar, version control, and management sign-off evidence under 5.1 and Clause 9.3."
+    ],
+    "whatYouMustAddFor42001": [
+      "Add AI-specific event triggers for out-of-cycle review: adoption of generative/agentic AI, new AI legislation, or major AI incident findings."
+    ],
+    "annexBGuidanceRef": "Annex B.2.4",
+    "annexBGuidanceNotes": "Annex B.2.4 notes that rapid evolution in AI capabilities and regulatory landscapes necessitates both scheduled and event-driven policy reviews."
+  },
+  {
+    "id": "A.3.2",
+    "domain42001": "A.3",
+    "domainTitle42001": "Internal organization",
+    "control42001Id": "A.3.2",
+    "control42001Title": "AI roles and responsibilities",
+    "control27001Ids": "5.2, 5.3",
+    "control27001Theme": "InfoSec roles & responsibilities; Segregation of duties",
+    "badge": "Extended Scope",
+    "summary": "Define and allocate AI governance, risk, oversight, and accountability roles across the lifecycle.",
+    "what27001GivesYou": [
+      "ISMS RACI matrix, CISO/InfoSec governance charter (5.2), and segregation of duties principles (5.3)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Assign clear ownership for AI Impact Assessments, dataset quality/provenance, model validation, human-in-the-loop oversight, and AI decommissioning.",
+      "Ensure independence/segregation between AI system builders and AI risk/impact reviewers."
+    ],
+    "annexBGuidanceRef": "Annex B.3.2",
+    "annexBGuidanceNotes": "Annex B.3.2 details role allocation across governance, development, deployment, monitoring, and compliance—ensuring conflict-of-interest separation in verification and impact sign-offs."
+  },
+  {
+    "id": "A.3.3",
+    "domain42001": "A.3",
+    "domainTitle42001": "Internal organization",
+    "control42001Id": "A.3.3",
+    "control42001Title": "Reporting of concerns",
+    "control27001Ids": "6.8",
+    "control27001Theme": "Information security event reporting",
+    "badge": "Extended Scope",
+    "summary": "Provide accessible, protected channels for personnel and stakeholders to report AI ethics, bias, or safety concerns.",
+    "what27001GivesYou": [
+      "Security incident/event reporting portal (6.8) and existing corporate whistleblower/ethics hotlines."
+    ],
+    "whatYouMustAddFor42001": [
+      "Extend reporting intake categories to capture non-security AI concerns: algorithmic bias, unsafe outputs, unauthorized shadow AI, and misuse.",
+      "Ensure non-retaliation protections and triage routing to AI Governance leads across the AI lifecycle."
+    ],
+    "annexBGuidanceRef": "Annex B.3.3",
+    "annexBGuidanceNotes": "Annex B.3.3 emphasizes confidential, accessible mechanisms enabling employees and external parties to raise concerns regarding AI impacts or policy breaches early."
+  },
+  {
+    "id": "A.4.2",
+    "domain42001": "A.4",
+    "domainTitle42001": "Resources for AI systems",
+    "control42001Id": "A.4.2",
+    "control42001Title": "Resource documentation",
+    "control27001Ids": "5.9",
+    "control27001Theme": "Inventory of information and other associated assets",
+    "badge": "Extended Scope",
+    "summary": "Maintain an authoritative inventory of all AI systems and their underlying resources.",
+    "what27001GivesYou": [
+      "CMDB / Information Asset Inventory (5.9) with asset owners, classification, and lifecycle tracking."
+    ],
+    "whatYouMustAddFor42001": [
+      "Create an AI System Registry capturing model type, version, third-party foundation model dependencies, intended use, risk tier, and links to A.4.3–A.4.6 resources."
+    ],
+    "annexBGuidanceRef": "Annex B.4.2",
+    "annexBGuidanceNotes": "Annex B.4.2 outlines documenting all core AI resources (data, tooling, compute, human skills) in a structured inventory linked to each AI system."
+  },
+  {
+    "id": "A.4.3",
+    "domain42001": "A.4",
+    "domainTitle42001": "Resources for AI systems",
+    "control42001Id": "A.4.3",
+    "control42001Title": "Data resources",
+    "control27001Ids": "5.9, 5.12",
+    "control27001Theme": "Asset inventory; Classification of information",
+    "badge": "Extended Scope",
+    "summary": "Document training, validation, testing, and production datasets used by AI systems.",
+    "what27001GivesYou": [
+      "Data asset cataloging (5.9) and sensitivity/confidentiality classification labels (5.12)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Record AI-specific data attributes: training/validation/test split purpose, licensing/consent scope, demographic coverage, and retention boundaries."
+    ],
+    "annexBGuidanceRef": "Annex B.4.3",
+    "annexBGuidanceNotes": "Annex B.4.3 guides organizations to document dataset origins, intended ML purpose, update cadence, and constraints on reuse."
+  },
+  {
+    "id": "A.4.4",
+    "domain42001": "A.4",
+    "domainTitle42001": "Resources for AI systems",
+    "control42001Id": "A.4.4",
+    "control42001Title": "Tooling resources",
+    "control27001Ids": "5.9, 8.19",
+    "control27001Theme": "Asset inventory; Installation of software on operational systems",
+    "badge": "Extended Scope",
+    "summary": "Document and govern ML frameworks, libraries, feature stores, evaluation harnesses, and third-party APIs.",
+    "what27001GivesYou": [
+      "Approved software list, SBOM tracking, and controlled software installation policies (8.19)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Include open-source ML frameworks, pre-trained model hubs (e.g., Hugging Face), vector databases, and bias/explainability evaluation libraries in governance reviews."
+    ],
+    "annexBGuidanceRef": "Annex B.4.4",
+    "annexBGuidanceNotes": "Annex B.4.4 covers cataloging development, testing, monitoring, and deployment tools, assessing version stability and security/trustworthiness impacts."
+  },
+  {
+    "id": "A.4.5",
+    "domain42001": "A.4",
+    "domainTitle42001": "Resources for AI systems",
+    "control42001Id": "A.4.5",
+    "control42001Title": "System and computing resources",
+    "control27001Ids": "5.9, 8.6",
+    "control27001Theme": "Asset inventory; Capacity management",
+    "badge": "Direct Parallel",
+    "summary": "Document and manage compute, GPU/TPU clusters, inference infrastructure, and environmental/capacity needs.",
+    "what27001GivesYou": [
+      "Cloud/on-prem infrastructure inventory (5.9) and capacity monitoring/scaling controls (8.6)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Account for GPU/accelerator bottlenecks during training and inference spikes, and document energy/environmental footprint where relevant."
+    ],
+    "annexBGuidanceRef": "Annex B.4.5",
+    "annexBGuidanceNotes": "Annex B.4.5 links compute resource planning to model training, inference latency, availability SLAs, and sustainability considerations."
+  },
+  {
+    "id": "A.4.6",
+    "domain42001": "A.4",
+    "domainTitle42001": "Resources for AI systems",
+    "control42001Id": "A.4.6",
+    "control42001Title": "Human resources",
+    "control27001Ids": "6.1, 6.3",
+    "control27001Theme": "Screening; InfoSec awareness, education and training",
+    "badge": "Extended Scope",
+    "summary": "Ensure qualified human competencies across AI engineering, governance, domain expertise, and human oversight.",
+    "what27001GivesYou": [
+      "HR background screening (6.1) and annual security training programs (6.3)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Document required AI competencies (ML engineering, fairness evaluation, domain subject-matter expertise, human-in-the-loop operators) and close capability gaps."
+    ],
+    "annexBGuidanceRef": "Annex B.4.6",
+    "annexBGuidanceNotes": "Annex B.4.6 stresses multidisciplinary competence—combining technical AI skills with legal, ethical, and domain expertise for oversight roles."
+  },
+  {
+    "id": "A.5.2",
+    "domain42001": "A.5",
+    "domainTitle42001": "Assessing impacts of AI systems",
+    "control42001Id": "A.5.2",
+    "control42001Title": "AI system impact assessment process",
+    "control27001Ids": "None (Nearest: 5.34)",
+    "control27001Theme": "No direct 27001 equivalent (5.34 covers PII privacy only)",
+    "badge": "Net-New in 42001",
+    "summary": "Establish a repeatable methodology to assess AI system impacts on individuals, groups, and societies.",
+    "what27001GivesYou": [
+      "Privacy/PII protection controls (5.34) and risk assessment workflow habits—but NO framework for societal, bias, or fundamental-rights impacts."
+    ],
+    "whatYouMustAddFor42001": [
+      "Design and approve a formal AI System Impact Assessment (AIIA) methodology defining triggers, scoring criteria, stakeholder consultation, and sign-off thresholds."
+    ],
+    "annexBGuidanceRef": "Annex B.5.2",
+    "annexBGuidanceNotes": "Annex B.5.2 details lifecycle triggers for conducting impact assessments (design, deployment, significant change) and integrating results into risk management."
+  },
+  {
+    "id": "A.5.3",
+    "domain42001": "A.5",
+    "domainTitle42001": "Assessing impacts of AI systems",
+    "control42001Id": "A.5.3",
+    "control42001Title": "Documentation of AI system impact assessments",
+    "control27001Ids": "None",
+    "control27001Theme": "No ISO 27001 equivalent",
+    "badge": "Net-New in 42001",
+    "summary": "Retain structured, auditable documentation of every executed AI System Impact Assessment.",
+    "what27001GivesYou": [
+      "Document control & retention mechanics (Clause 7.5) to store completed assessment records."
+    ],
+    "whatYouMustAddFor42001": [
+      "Standardized AIIA record template capturing system purpose, deployment context, foreseeable misuse, identified harms, mitigation measures, and residual impact approvals."
+    ],
+    "annexBGuidanceRef": "Annex B.5.3",
+    "annexBGuidanceNotes": "Annex B.5.3 specifies retaining AIIA records throughout the system lifecycle and updating them whenever context, data, or model behavior changes."
+  },
+  {
+    "id": "A.5.4",
+    "domain42001": "A.5",
+    "domainTitle42001": "Assessing impacts of AI systems",
+    "control42001Id": "A.5.4",
+    "control42001Title": "Assessing AI system impact on individuals or groups of individuals",
+    "control27001Ids": "5.34 (Partial)",
+    "control27001Theme": "Privacy and protection of PII (partial overlap only)",
+    "badge": "Net-New in 42001",
+    "summary": "Evaluate potential harms to individual rights, safety, accessibility, fairness, and demographic equity.",
+    "what27001GivesYou": [
+      "PII confidentiality and breach-impact awareness under 5.34."
+    ],
+    "whatYouMustAddFor42001": [
+      "Assess non-privacy individual/group harms: discriminatory outcomes, loss of human agency/autonomy, psychological/physical safety risks, and disparate error rates across protected groups."
+    ],
+    "annexBGuidanceRef": "Annex B.5.4",
+    "annexBGuidanceNotes": "Annex B.5.4 instructs evaluators to examine legal rights, accessibility, human oversight adequacy, and disproportionate impacts on vulnerable or protected groups."
+  },
+  {
+    "id": "A.5.5",
+    "domain42001": "A.5",
+    "domainTitle42001": "Assessing impacts of AI systems",
+    "control42001Id": "A.5.5",
+    "control42001Title": "Assessing AI system impacts on societies",
+    "control27001Ids": "None",
+    "control27001Theme": "No ISO 27001 equivalent",
+    "badge": "Net-New in 42001",
+    "summary": "Assess macro-level societal impacts including democratic processes, public trust, labor, and environment.",
+    "what27001GivesYou": [
+      "No ISMS control evaluates macro-societal or environmental externalities of technology deployments."
+    ],
+    "whatYouMustAddFor42001": [
+      "Evaluate systemic risks where applicable: misinformation/deepfakes, critical infrastructure dependency, labor/economic disruption, and energy/carbon impact."
+    ],
+    "annexBGuidanceRef": "Annex B.5.5",
+    "annexBGuidanceNotes": "Annex B.5.5 guides organizations to assess broader social, economic, democratic, and environmental consequences proportional to system scale."
+  },
+  {
+    "id": "A.6.1.2",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.1.2",
+    "control42001Title": "Objectives for responsible development of AI systems",
+    "control27001Ids": "8.25",
+    "control27001Theme": "Secure development life cycle",
+    "badge": "Extended Scope",
+    "summary": "Define clear trustworthiness and responsible engineering objectives for AI development.",
+    "what27001GivesYou": [
+      "Secure SDLC policies and security-by-design objectives (8.25)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Embed fairness, explainability, robustness, safety, and privacy-by-design targets alongside security objectives at project inception."
+    ],
+    "annexBGuidanceRef": "Annex B.6.1.2",
+    "annexBGuidanceNotes": "Annex B.6.1.2 recommends establishing measurable responsible-AI objectives before model architecture or data collection begins."
+  },
+  {
+    "id": "A.6.1.3",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.1.3",
+    "control42001Title": "Processes for responsible design and development of AI systems",
+    "control27001Ids": "8.25, 8.27",
+    "control27001Theme": "Secure SDLC; Secure system architecture and engineering principles",
+    "badge": "Extended Scope",
+    "summary": "Establish end-to-end engineering processes embedding AI risk controls into design and development.",
+    "what27001GivesYou": [
+      "SDLC stage-gate reviews, threat modeling, and secure architecture standards (8.25, 8.27)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Integrate AI-specific stage gates: AIIA sign-off, model architecture justification, human-oversight UX design, and adversarial AI threat modeling (e.g., prompt injection, data poisoning)."
+    ],
+    "annexBGuidanceRef": "Annex B.6.1.3",
+    "annexBGuidanceNotes": "Annex B.6.1.3 describes iterative ML lifecycle governance covering problem formulation, design choices, validation gates, and multidisciplinary sign-offs."
+  },
+  {
+    "id": "A.6.2.2",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.2",
+    "control42001Title": "AI system requirements and specification",
+    "control27001Ids": "8.26",
+    "control27001Theme": "Application security requirements",
+    "badge": "Extended Scope",
+    "summary": "Specify functional, security, accuracy, fairness, safety, and human-oversight requirements before build/buy.",
+    "what27001GivesYou": [
+      "Application security requirements checklists (8.26) in PRDs and RFPs."
+    ],
+    "whatYouMustAddFor42001": [
+      "Define explicit thresholds for accuracy, latency, explainability, subgroup fairness tolerances, fallback behavior, and intended operational boundaries."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.2",
+    "annexBGuidanceNotes": "Annex B.6.2.2 highlights documenting both technical performance metrics and trustworthiness/regulatory constraints as verifiable specifications."
+  },
+  {
+    "id": "A.6.2.3",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.3",
+    "control42001Title": "Documentation of AI system design and development",
+    "control27001Ids": "8.27, 8.32",
+    "control27001Theme": "Secure architecture principles; Change management",
+    "badge": "Extended Scope",
+    "summary": "Document model architecture, hyperparameters, training runs, feature selection, and design trade-offs.",
+    "what27001GivesYou": [
+      "System architecture diagrams and software change logs (8.27, 8.32)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Maintain ML experiment tracking: model lineage, training configurations, prompt/system-instruction versions, and rationale for algorithm selection."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.3",
+    "annexBGuidanceNotes": "Annex B.6.2.3 advises recording design decisions, trade-offs (e.g., interpretability vs. accuracy), and versioned model artifacts for auditability."
+  },
+  {
+    "id": "A.6.2.4",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.4",
+    "control42001Title": "AI system verification and validation",
+    "control27001Ids": "8.29, 8.31",
+    "control27001Theme": "Security testing in dev & acceptance; Separation of dev/test/prod",
+    "badge": "Extended Scope",
+    "summary": "Verify and validate AI models against accuracy, fairness, robustness, safety, and security criteria pre-release.",
+    "what27001GivesYou": [
+      "SAST/DAST, penetration testing, UAT sign-offs (8.29), and isolated dev/test/prod environments (8.31)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Conduct holdout/out-of-distribution validation, subgroup bias testing, adversarial red-teaming (jailbreaks, evasion), and human-oversight failover testing."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.4",
+    "annexBGuidanceNotes": "Annex B.6.2.4 distinguishes verification (meets technical specs) from validation (performs safely and fairly in realistic deployment conditions)."
+  },
+  {
+    "id": "A.6.2.5",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.5",
+    "control42001Title": "AI system deployment",
+    "control27001Ids": "8.29, 8.32",
+    "control27001Theme": "Acceptance testing; Change management",
+    "badge": "Direct Parallel",
+    "summary": "Control AI model promotion to production via formal deployment checklists, approvals, and rollback plans.",
+    "what27001GivesYou": [
+      "Change Advisory Board (CAB) release gates, CI/CD deployment approvals, and rollback procedures (8.32)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Ensure deployment checklist verifies completed AIIA (A.5), approved SoA controls, active monitoring hooks, and staged rollout/canary guardrails."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.5",
+    "annexBGuidanceNotes": "Annex B.6.2.5 covers production release readiness, phased deployment (canary/shadow modes), and ensuring operational support teams are briefed."
+  },
+  {
+    "id": "A.6.2.6",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.6",
+    "control42001Title": "AI system operation and monitoring",
+    "control27001Ids": "8.16, 8.6",
+    "control27001Theme": "Monitoring activities; Capacity management",
+    "badge": "Extended Scope",
+    "summary": "Continuously monitor live AI behavior for data/concept drift, accuracy decay, bias emergence, and safety breaches.",
+    "what27001GivesYou": [
+      "SIEM/SOC infrastructure monitoring, anomaly alerting, and uptime/capacity telemetry (8.16, 8.6)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Implement ML observability: input feature drift, prediction distribution shifts, hallucination/toxicity monitors, human override rates, and automated kill-switch triggers."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.6",
+    "annexBGuidanceNotes": "Annex B.6.2.6 addresses continuous post-market monitoring, defining retraining/recalibration triggers, and maintaining human intervention readiness."
+  },
+  {
+    "id": "A.6.2.7",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.7",
+    "control42001Title": "AI system technical documentation",
+    "control27001Ids": "5.37",
+    "control27001Theme": "Documented operating procedures",
+    "badge": "Extended Scope",
+    "summary": "Maintain comprehensive technical runbooks, model cards, and operational documentation across the AI lifecycle.",
+    "what27001GivesYou": [
+      "Standardized IT operating runbooks and system administration documentation (5.37)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Maintain living Model Cards / System Cards detailing model capabilities, known limitations, evaluation benchmarks, dependencies, and maintenance procedures."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.7",
+    "annexBGuidanceNotes": "Annex B.6.2.7 specifies maintaining up-to-date technical documentation suitable for internal operators, auditors, and regulatory inspection."
+  },
+  {
+    "id": "A.6.2.8",
+    "domain42001": "A.6",
+    "domainTitle42001": "AI system life cycle",
+    "control42001Id": "A.6.2.8",
+    "control42001Title": "AI system recording of event logs",
+    "control27001Ids": "8.15",
+    "control27001Theme": "Logging",
+    "badge": "Direct Parallel",
+    "summary": "Log AI system inputs, outputs/decisions, model versions, human overrides, and anomalies for traceability.",
+    "what27001GivesYou": [
+      "Tamper-evident centralized logging, clock synchronization (8.17), log retention policies, and SIEM forwarding (8.15)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Log AI-specific audit trail fields: model/prompt version ID, inference timestamp, confidence scores, human-in-the-loop override actions, and input/output hashes (respecting PII minimization)."
+    ],
+    "annexBGuidanceRef": "Annex B.6.2.8",
+    "annexBGuidanceNotes": "Annex B.6.2.8 aligns closely with 8.15 while ensuring logs enable post-incident AI decision reconstruction and traceability."
+  },
+  {
+    "id": "A.7.2",
+    "domain42001": "A.7",
+    "domainTitle42001": "Data for AI systems",
+    "control42001Id": "A.7.2",
+    "control42001Title": "Data for development and enhancement of AI system",
+    "control27001Ids": "5.12, 8.33",
+    "control27001Theme": "Classification of information; Test information",
+    "badge": "Extended Scope",
+    "summary": "Define policies and controls for selecting, governing, and managing datasets used to train, fine-tune, or evaluate AI.",
+    "what27001GivesYou": [
+      "Information classification rules (5.12) and protections around using production PII in test environments (8.33)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Establish ML data governance criteria covering dataset suitability for intended purpose, prevention of train/test data leakage, and restrictions on using customer prompts/data for retraining."
+    ],
+    "annexBGuidanceRef": "Annex B.7.2",
+    "annexBGuidanceNotes": "Annex B.7.2 requires formal alignment between dataset characteristics and the AI system's intended purpose and risk profile."
+  },
+  {
+    "id": "A.7.3",
+    "domain42001": "A.7",
+    "domainTitle42001": "Data for AI systems",
+    "control42001Id": "A.7.3",
+    "control42001Title": "Acquisition of data",
+    "control27001Ids": "5.32, 5.34",
+    "control27001Theme": "Intellectual property rights; Privacy and protection of PII",
+    "badge": "Extended Scope",
+    "summary": "Verify lawful, ethical, and rights-cleared acquisition of training, RAG, and evaluation datasets.",
+    "what27001GivesYou": [
+      "IP compliance reviews (5.32) and PII consent/lawful basis verification (5.34)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Verify commercial licensing for open datasets/web-scraped corpora, track data usage restrictions (e.g., non-commercial vs. enterprise), and validate synthetic data generation boundaries."
+    ],
+    "annexBGuidanceRef": "Annex B.7.3",
+    "annexBGuidanceNotes": "Annex B.7.3 emphasizes documenting legal rights, consent validity, and ethical sourcing before ingesting external or internal data into AI pipelines."
+  },
+  {
+    "id": "A.7.4",
+    "domain42001": "A.7",
+    "domainTitle42001": "Data for AI systems",
+    "control42001Id": "A.7.4",
+    "control42001Title": "Quality of data for AI systems",
+    "control27001Ids": "None (27001 Integrity ≠ ML Quality)",
+    "control27001Theme": "No direct 27001 equivalent",
+    "badge": "Net-New in 42001",
+    "summary": "Specify and validate ML data quality: completeness, accuracy, representativeness, balance, and label consistency.",
+    "what27001GivesYou": [
+      "Bit-level integrity/hashing and anti-tampering controls—which do NOT detect sampling bias, noisy labels, or unrepresentative populations."
+    ],
+    "whatYouMustAddFor42001": [
+      "Define quantitative data quality metrics per AI system (missingness, class balance, demographic representativeness, inter-annotator agreement) and block training on failing datasets."
+    ],
+    "annexBGuidanceRef": "Annex B.7.4",
+    "annexBGuidanceNotes": "Annex B.7.4 references ISO/IEC 5259 (Data quality for analytics and ML) concepts: completeness, representativeness, timeliness, and bias checks."
+  },
+  {
+    "id": "A.7.5",
+    "domain42001": "A.7",
+    "domainTitle42001": "Data for AI systems",
+    "control42001Id": "A.7.5",
+    "control42001Title": "Data provenance",
+    "control27001Ids": "None (Nearest: 5.9 / 8.15)",
+    "control27001Theme": "No direct 27001 equivalent",
+    "badge": "Net-New in 42001",
+    "summary": "Track end-to-end lineage of AI data from original source through transformations to specific model versions.",
+    "what27001GivesYou": [
+      "High-level asset ownership (5.9) and access logs (8.15), without dataset-to-model lineage tracking."
+    ],
+    "whatYouMustAddFor42001": [
+      "Implement data lineage tooling/datasheets recording origin, collection date, ingestion pipeline, curation steps, and exact hash/version linked to each trained model."
+    ],
+    "annexBGuidanceRef": "Annex B.7.5",
+    "annexBGuidanceNotes": "Annex B.7.5 explains that provenance enables root-cause tracing when a model exhibits bias, IP disputes, or data poisoning—and supports selective data unlearning/deletion."
+  },
+  {
+    "id": "A.7.6",
+    "domain42001": "A.7",
+    "domainTitle42001": "Data for AI systems",
+    "control42001Id": "A.7.6",
+    "control42001Title": "Data preparation",
+    "control27001Ids": "8.11, 8.33",
+    "control27001Theme": "Data masking; Test information",
+    "badge": "Extended Scope",
+    "summary": "Document and control cleaning, normalization, augmentation, labeling, and anonymization steps.",
+    "what27001GivesYou": [
+      "Data masking/pseudonymization techniques (8.11) and test data sanitization procedures (8.33)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Document how preprocessing choices (imputation, outlier removal, synthetic oversampling, prompt chunking) alter statistical properties and verify no bias is introduced."
+    ],
+    "annexBGuidanceRef": "Annex B.7.6",
+    "annexBGuidanceNotes": "Annex B.7.6 warns that data preparation pipelines can inadvertently introduce bias or strip protective context if transformations are undocumented."
+  },
+  {
+    "id": "A.8.2",
+    "domain42001": "A.8",
+    "domainTitle42001": "Information for interested parties of AI systems",
+    "control42001Id": "A.8.2",
+    "control42001Title": "System documentation and information for users",
+    "control27001Ids": "5.37",
+    "control27001Theme": "Documented operating procedures",
+    "badge": "Extended Scope",
+    "summary": "Provide clear, accessible disclosures and usage guidance to AI system users and affected individuals.",
+    "what27001GivesYou": [
+      "Customer-facing security documentation and internal user guides (5.37)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Publish AI user disclosures: notification that users are interacting with AI, intended use, known limitations, accuracy/confidence caveats, and instructions for human escalation."
+    ],
+    "annexBGuidanceRef": "Annex B.8.2",
+    "annexBGuidanceNotes": "Annex B.8.2 specifies communicating system capabilities, limitations, assumptions, and required human oversight in plain language tailored to the user persona."
+  },
+  {
+    "id": "A.8.3",
+    "domain42001": "A.8",
+    "domainTitle42001": "Information for interested parties of AI systems",
+    "control42001Id": "A.8.3",
+    "control42001Title": "External reporting",
+    "control27001Ids": "5.5, 5.26",
+    "control27001Theme": "Contact with authorities; Response to InfoSec incidents",
+    "badge": "Extended Scope",
+    "summary": "Enable external interested parties to report adverse AI impacts and fulfill regulatory AI reporting duties.",
+    "what27001GivesYou": [
+      "Designated regulatory authority contacts (5.5) and external breach notification playbooks (5.26)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Establish an external feedback/complaint mechanism for individuals impacted by AI decisions and map AI-specific statutory reporting obligations."
+    ],
+    "annexBGuidanceRef": "Annex B.8.3",
+    "annexBGuidanceNotes": "Annex B.8.3 covers transparent channels for external stakeholders to report AI malfunctions or harms, and tracking regulatory notification timelines."
+  },
+  {
+    "id": "A.8.4",
+    "domain42001": "A.8",
+    "domainTitle42001": "Information for interested parties of AI systems",
+    "control42001Id": "A.8.4",
+    "control42001Title": "Communication of incidents",
+    "control27001Ids": "5.24, 5.25, 5.26, 6.8",
+    "control27001Theme": "Information security incident management",
+    "badge": "Extended Scope",
+    "summary": "Communicate AI-related incidents (safety failures, severe bias, harmful outputs) to affected parties promptly.",
+    "what27001GivesYou": [
+      "Mature Incident Response Plan (5.24–5.26), severity classification, and breach notification templates."
+    ],
+    "whatYouMustAddFor42001": [
+      "Add AI incident severity definitions (e.g., systemic discriminatory output, hallucinated critical advice, model compromise) and stakeholder communication playbooks."
+    ],
+    "annexBGuidanceRef": "Annex B.8.4",
+    "annexBGuidanceNotes": "Annex B.8.4 extends incident response communications beyond data breaches to operational AI harms affecting users, customers, or regulators."
+  },
+  {
+    "id": "A.8.5",
+    "domain42001": "A.8",
+    "domainTitle42001": "Information for interested parties of AI systems",
+    "control42001Id": "A.8.5",
+    "control42001Title": "Information for interested parties",
+    "control27001Ids": "5.5, 5.6",
+    "control27001Theme": "Contact with authorities; Contact with special interest groups",
+    "badge": "Extended Scope",
+    "summary": "Establish transparent reporting and information sharing with regulators, auditors, partners, and affected communities.",
+    "what27001GivesYou": [
+      "Regulatory liaison procedures (5.5) and industry/ISAC collaboration channels (5.6)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Determine what AI governance disclosures (transparency reports, model cards, impact summaries) are provided proactively or on request to interested parties."
+    ],
+    "annexBGuidanceRef": "Annex B.8.5",
+    "annexBGuidanceNotes": "Annex B.8.5 guides proactive transparency practices balancing openness to regulators/affected parties with IP and security protection."
+  },
+  {
+    "id": "A.9.2",
+    "domain42001": "A.9",
+    "domainTitle42001": "Use of AI systems",
+    "control42001Id": "A.9.2",
+    "control42001Title": "Processes for responsible use of AI systems",
+    "control27001Ids": "5.10",
+    "control27001Theme": "Acceptable use of information and other associated assets",
+    "badge": "Extended Scope",
+    "summary": "Operationalize workflows ensuring AI systems are used responsibly, with human oversight and safeguard checks.",
+    "what27001GivesYou": [
+      "Acceptable Use Policy (5.10) enforcement and IT access governance."
+    ],
+    "whatYouMustAddFor42001": [
+      "Implement operational guardrails for AI usage: approved tool registries, human review workflows for high-stakes outputs, and prohibition of sensitive data entry into unapproved AI."
+    ],
+    "annexBGuidanceRef": "Annex B.9.2",
+    "annexBGuidanceNotes": "Annex B.9.2 focuses on translating responsible-use principles into concrete operational processes, human-oversight protocols, and user training."
+  },
+  {
+    "id": "A.9.3",
+    "domain42001": "A.9",
+    "domainTitle42001": "Use of AI systems",
+    "control42001Id": "A.9.3",
+    "control42001Title": "Objectives for responsible use of AI systems",
+    "control27001Ids": "5.10",
+    "control27001Theme": "Acceptable use of information and other associated assets",
+    "badge": "Extended Scope",
+    "summary": "Define clear, measurable objectives governing how internal teams and users deploy and interact with AI.",
+    "what27001GivesYou": [
+      "Acceptable use compliance objectives and employee attestation tracking (5.10)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Set measurable responsible-use objectives (e.g., 100% human verification on Tier-1 AI decisions, zero unapproved GenAI shadow usage for regulated data)."
+    ],
+    "annexBGuidanceRef": "Annex B.9.3",
+    "annexBGuidanceNotes": "Annex B.9.3 advises aligning operational usage objectives with organizational risk appetite, legal compliance, and trustworthiness commitments."
+  },
+  {
+    "id": "A.9.4",
+    "domain42001": "A.9",
+    "domainTitle42001": "Use of AI systems",
+    "control42001Id": "A.9.4",
+    "control42001Title": "Intended use of the AI system",
+    "control27001Ids": "None",
+    "control27001Theme": "No direct 27001 equivalent (purpose limitation / misuse prevention)",
+    "badge": "Net-New in 42001",
+    "summary": "Ensure AI systems are deployed strictly within their validated intended use, domain, and operating assumptions.",
+    "what27001GivesYou": [
+      "Access authorization controls (who can access a system)—which do not prevent authorized users from misapplying an AI model to an unvalidated domain."
+    ],
+    "whatYouMustAddFor42001": [
+      "Document explicit intended use vs. out-of-scope/prohibited use cases per AI system, implement technical guardrails against scope creep, and require re-assessment (6.1.4/8.4) before repurposing."
+    ],
+    "annexBGuidanceRef": "Annex B.9.4",
+    "annexBGuidanceNotes": "Annex B.9.4 warns against 'function creep'—deploying an AI model outside the population, geography, or decision context for which it was validated."
+  },
+  {
+    "id": "A.10.2",
+    "domain42001": "A.10",
+    "domainTitle42001": "Third-party and customer relationships",
+    "control42001Id": "A.10.2",
+    "control42001Title": "Allocating responsibilities",
+    "control27001Ids": "5.19, 5.20",
+    "control27001Theme": "InfoSec in supplier relationships & supplier agreements",
+    "badge": "Extended Scope",
+    "summary": "Explicitly allocate AIMS and AI lifecycle responsibilities across providers, suppliers, partners, and customers.",
+    "what27001GivesYou": [
+      "Standard vendor security addenda and shared-responsibility matrices for cloud/SaaS (5.19, 5.20)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Establish an AI Shared Responsibility Matrix per third-party/partner relationship covering data rights, bias testing, impact assessment inputs, monitoring, and incident notification."
+    ],
+    "annexBGuidanceRef": "Annex B.10.2",
+    "annexBGuidanceNotes": "Annex B.10.2 recognizes complex AI supply chains (data suppliers, foundation model providers, integrators) and requires contractual clarity on who owns each control."
+  },
+  {
+    "id": "A.10.3",
+    "domain42001": "A.10",
+    "domainTitle42001": "Third-party and customer relationships",
+    "control42001Id": "A.10.3",
+    "control42001Title": "Suppliers",
+    "control27001Ids": "5.19, 5.20, 5.21, 5.22",
+    "control27001Theme": "Supplier relationships, agreements, ICT supply chain & monitoring",
+    "badge": "Direct Parallel",
+    "summary": "Assess, contractually bind, and monitor AI suppliers (foundation models, SaaS AI, data vendors) for AIMS alignment.",
+    "what27001GivesYou": [
+      "Third-Party Risk Management (TPRM) onboarding questionnaires, security clauses, ICT supply chain tracking (5.21), and annual vendor reviews (5.22)."
+    ],
+    "whatYouMustAddFor42001": [
+      "Extend TPRM questionnaires with AI-specific checks: training data rights, zero-data-retention guarantees, model update advance notice, safety evaluations, and sub-processor transparency."
+    ],
+    "annexBGuidanceRef": "Annex B.10.3",
+    "annexBGuidanceNotes": "Annex B.10.3 parallels 5.19–5.22 directly, extending supplier due diligence to AI trustworthiness, model card transparency, and supply-chain accountability."
+  },
+  {
+    "id": "A.10.4",
+    "domain42001": "A.10",
+    "domainTitle42001": "Third-party and customer relationships",
+    "control42001Id": "A.10.4",
+    "control42001Title": "Customers",
+    "control27001Ids": "5.19–5.20 (Inverted)",
+    "control27001Theme": "Downstream customer obligations (beyond inward 27001 vendor focus)",
+    "badge": "Extended Scope",
+    "summary": "Ensure AI products/services delivered to customers include clear expectations, intended use guidance, and impact support.",
+    "what27001GivesYou": [
+      "Customer trust portals, SOC 2/ISO 27001 attestations, and SLA security terms."
+    ],
+    "whatYouMustAddFor42001": [
+      "If acting as an AI provider/producer, supply customers with documentation needed to fulfill THEIR AIMS obligations: model cards, intended use boundaries, known risks, and configuration controls."
+    ],
+    "annexBGuidanceRef": "Annex B.10.4",
+    "annexBGuidanceNotes": "Annex B.10.4 addresses the outbound relationship—empowering downstream customers to deploy your AI safely, ethically, and in compliance with their own governance."
+  }
+]

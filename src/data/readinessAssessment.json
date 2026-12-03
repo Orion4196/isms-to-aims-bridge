@@ -1,0 +1,122 @@
+[
+  {
+    "id": "area-1",
+    "category": "Context & Governance",
+    "title": "AI System Inventory & Organizational Role Mapping",
+    "iso27001Baseline": "Asset Inventory (A.5.9) & Scope (Clause 4.3)",
+    "iso42001Target": "Clause 4.1, 4.3 & Annex A.4.2",
+    "weight": 10,
+    "description": "Catalog all internal, embedded, and third-party AI systems (including GenAI/shadow AI) and assign the organization's AI role (provider, producer, customer, partner).",
+    "roadmapPhaseIfGap": "30-Day",
+    "gapAction": "Run an enterprise AI discovery sweep and extend your ISMS CMDB/Asset Register with an AI System Registry tab capturing role, risk tier, and owner.",
+    "deliverable": "Approved AI System Inventory & Integrated ISMS/AIMS Scope Statement"
+  },
+  {
+    "id": "area-2",
+    "category": "Context & Governance",
+    "title": "AI Policy & Cross-Policy Alignment",
+    "iso27001Baseline": "Information Security Policy (Clause 5.2, A.5.1)",
+    "iso42001Target": "Clause 5.2 & Annex A.2.2–A.2.4",
+    "weight": 10,
+    "description": "Establish an executive-approved AI Policy addressing trustworthiness, ethical guardrails, and alignment with InfoSec, Privacy, HR, and IP policies.",
+    "roadmapPhaseIfGap": "30-Day",
+    "gapAction": "Draft and ratify a standalone AI Policy (or integrated InfoSec & AI Policy) signed by top management and cross-referenced to A.2.",
+    "deliverable": "Signed AI Policy & Updated Governance Charter"
+  },
+  {
+    "id": "area-3",
+    "category": "Context & Governance",
+    "title": "AI Governance Roles, Oversight & Concern Reporting",
+    "iso27001Baseline": "InfoSec Roles & Event Reporting (Clause 5.3, A.5.2, A.6.8)",
+    "iso42001Target": "Clause 5.3 & Annex A.3.2–A.3.3",
+    "weight": 9,
+    "description": "Assign AI risk owners, model validators, and human-oversight authorities, plus a non-retaliatory channel for reporting bias, safety, or shadow AI concerns.",
+    "roadmapPhaseIfGap": "30-Day",
+    "gapAction": "Extend the ISMS RACI matrix with AI lifecycle gates and add an 'AI Ethics/Safety Concern' intake category to your reporting portal.",
+    "deliverable": "Updated ISMS/AIMS RACI Matrix & Concern Reporting Workflow"
+  },
+  {
+    "id": "area-4",
+    "category": "Risk & Impact",
+    "title": "AI Trustworthiness Risk Assessment Criteria",
+    "iso27001Baseline": "CIA Risk Assessment Methodology (Clause 6.1.2)",
+    "iso42001Target": "Clause 6.1.2, 8.2 & Annex C",
+    "weight": 11,
+    "description": "Expand risk criteria beyond Confidentiality, Integrity, and Availability to score fairness, explainability, robustness, safety, and societal harm.",
+    "roadmapPhaseIfGap": "60-Day",
+    "gapAction": "Revise the ISMS Risk Assessment Methodology to incorporate AI Trustworthiness risk scales and Annex C risk sources.",
+    "deliverable": "Updated Enterprise ISMS/AIMS Risk Methodology"
+  },
+  {
+    "id": "area-5",
+    "category": "Risk & Impact",
+    "title": "AI System Impact Assessment (AIIA) Process & Records",
+    "iso27001Baseline": "None (Nearest: DPIA / A.5.34 PII Protection)",
+    "iso42001Target": "Clause 6.1.4, 8.4 & Annex A.5.2–A.5.5",
+    "weight": 13,
+    "description": "Operationalize a mandatory AI System Impact Assessment evaluating consequences for individuals, demographic groups, and society—including foreseeable misuse.",
+    "roadmapPhaseIfGap": "60-Day",
+    "gapAction": "Build a standardized AIIA template and require completed, signed impact assessments before production launch of any in-scope AI system.",
+    "deliverable": "AIIA SOP, Template, and Executed Assessments for Tier-1 Systems"
+  },
+  {
+    "id": "area-6",
+    "category": "Risk & Impact",
+    "title": "AIMS Statement of Applicability (38 Annex A Controls)",
+    "iso27001Baseline": "ISO 27001 SoA (93 Controls, Clause 6.1.3)",
+    "iso42001Target": "Clause 6.1.3 & Annex A.2–A.10",
+    "weight": 10,
+    "description": "Evaluate all 38 controls in ISO/IEC 42001 Annex A, documenting inclusion/exclusion justifications and mapping existing 27001 controls.",
+    "roadmapPhaseIfGap": "60-Day",
+    "gapAction": "Create an AIMS SoA workbook pre-mapped to your existing ISO 27001 SoA to isolate net-new control gaps and obtain risk owner approval.",
+    "deliverable": "Approved AIMS Statement of Applicability (SoA v1.0)"
+  },
+  {
+    "id": "area-7",
+    "category": "Lifecycle & Data",
+    "title": "AI SDLC Verification, Validation & Drift Monitoring",
+    "iso27001Baseline": "Secure SDLC & SIEM Logging (A.8.15, A.8.16, A.8.25, A.8.29)",
+    "iso42001Target": "Annex A.6.1.2–A.6.2.8",
+    "weight": 10,
+    "description": "Extend SDLC release gates and SIEM monitoring to include bias/robustness validation, model cards, AI decision logging, and post-deployment drift alerts.",
+    "roadmapPhaseIfGap": "60-Day",
+    "gapAction": "Embed AI validation gates (accuracy, bias, red-teaming) into CI/CD and configure MLOps drift/override telemetry alerts.",
+    "deliverable": "Responsible AI SDLC Gate Checklist & Drift Monitoring Playbook"
+  },
+  {
+    "id": "area-8",
+    "category": "Lifecycle & Data",
+    "title": "ML Data Quality & End-to-End Data Provenance",
+    "iso27001Baseline": "Data Classification & Masking (A.5.12, A.8.11, A.8.33)",
+    "iso42001Target": "Annex A.7.2–A.7.6",
+    "weight": 10,
+    "description": "Verify lawful data acquisition, ML quality/representativeness checks, preprocessing documentation, and lineage from raw data to trained model versions.",
+    "roadmapPhaseIfGap": "90-Day",
+    "gapAction": "Implement Dataset Datasheets & Provenance logs linking every production model/RAG index to verified data sources and quality checks.",
+    "deliverable": "Data Provenance Standard & ML Data Quality Gate"
+  },
+  {
+    "id": "area-9",
+    "category": "Use & Transparency",
+    "title": "Intended Use Boundaries & User Transparency Disclosures",
+    "iso27001Baseline": "Acceptable Use & SOPs (A.5.10, A.5.37)",
+    "iso42001Target": "Annex A.8.2–A.8.5 & A.9.2–A.9.4",
+    "weight": 8,
+    "description": "Enforce intended-use boundaries to prevent scope creep, provide clear AI disclosures/limitations to users, and adapt incident comms for AI harms.",
+    "roadmapPhaseIfGap": "90-Day",
+    "gapAction": "Publish AI system user disclosures/model cards, define prohibited repurposing controls, and update the Incident Response Plan for AI harms.",
+    "deliverable": "AI Transparency Notice Pack & Updated AI Incident Playbook"
+  },
+  {
+    "id": "area-10",
+    "category": "Supply Chain & Audit",
+    "title": "Third-Party AI TPRM & Integrated Internal Audit",
+    "iso27001Baseline": "Supplier Security & Internal Audit (A.5.19–5.22, Clause 9.2–9.3)",
+    "iso42001Target": "Clause 9.2–9.3 & Annex A.10.2–A.10.4",
+    "weight": 9,
+    "description": "Extend vendor security reviews to cover foundation model/AI suppliers, allocate downstream customer obligations, and run an integrated ISMS+AIMS audit.",
+    "roadmapPhaseIfGap": "90-Day",
+    "gapAction": "Update TPRM vendor questionnaires with AI clauses (training rights, model updates, zero retention) and conduct an integrated internal audit before Management Review.",
+    "deliverable": "AI TPRM Addendum & Integrated ISMS/AIMS Internal Audit Report"
+  }
+]

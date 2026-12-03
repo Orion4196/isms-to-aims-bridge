@@ -1,0 +1,507 @@
+[
+  {
+    "id": "clause-4-1",
+    "clauseNumber": "4.1",
+    "clauseGroup": "Context of the Organization",
+    "clauseGroupNumber": 4,
+    "title42001": "Understanding the organization and its context",
+    "title27001": "Understanding the organization and its context",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 65,
+    "sharedHarmonizedStructure": [
+      "Identify internal and external issues relevant to the organization's purpose and strategic direction.",
+      "Review and update context factors periodically as part of governance cadence.",
+      "Reuse existing PESTLE / SWOT / regulatory landscape registers from the ISMS."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must explicitly determine the organization's role(s) with respect to AI systems (e.g., AI provider, AI producer, AI customer, AI partner, or internal deployer).",
+      "Incorporate external AI context: regulatory mandates (EU AI Act, NIST AI RMF alignment), cultural norms, societal expectations, and ethical constraints.",
+      "Include climate change relevance assessment (Harmonized Structure Amendment 1:2024 aligned in 42001, plus AI compute/energy footprint considerations)."
+    ],
+    "auditEvidenceTip": "Extend your ISMS Context Register with an 'AI Ecosystem Role' column per AI system/business unit and document climate change relevance.",
+    "keyReferences": ["ISO/IEC 42001 §4.1", "ISO/IEC 27001 §4.1", "Annex A.10"]
+  },
+  {
+    "id": "clause-4-2",
+    "clauseNumber": "4.2",
+    "clauseGroup": "Context of the Organization",
+    "clauseGroupNumber": 4,
+    "title42001": "Understanding the needs and expectations of interested parties",
+    "title27001": "Understanding the needs and expectations of interested parties",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 65,
+    "sharedHarmonizedStructure": [
+      "Maintain a stakeholder register mapping interested parties and their legal, regulatory, and contractual requirements.",
+      "Reuse existing corporate legal, privacy, customer, and regulator tracking workflows."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Expand interested parties beyond customers, regulators, and shareholders to explicitly include affected individuals, vulnerable groups, AI subjects, and society at large.",
+      "Capture expectations around fairness, transparency, human oversight, explainability, and AI safety—including climate change expectations where relevant."
+    ],
+    "auditEvidenceTip": "Add 'Affected Individuals / End-Subjects' and 'AI Ecosystem Partners (Model/Data Suppliers)' as rows in your ISMS Interested Parties Register.",
+    "keyReferences": ["ISO/IEC 42001 §4.2", "ISO/IEC 27001 §4.2", "Annex A.8"]
+  },
+  {
+    "id": "clause-4-3",
+    "clauseNumber": "4.3",
+    "clauseGroup": "Context of the Organization",
+    "clauseGroupNumber": 4,
+    "title42001": "Determining the scope of the AI management system",
+    "title27001": "Determining the scope of the information security management system",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "Documented scope statement defining organizational, physical, and logical boundaries.",
+      "Considers internal/external issues (4.1) and interested party requirements (4.2).",
+      "Available as documented information and aligned with existing ISMS scope governance."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must specify which AI systems, AI-enabled products, business units, and lifecycle stages (design, development, deployment, procurement, operation) are in scope.",
+      "Account for third-party foundation models, SaaS AI features, and embedded ML pipelines."
+    ],
+    "auditEvidenceTip": "Publish an Integrated ISMS/AIMS Scope Statement that explicitly enumerates covered AI systems and organizational roles.",
+    "keyReferences": ["ISO/IEC 42001 §4.3", "ISO/IEC 27001 §4.3"]
+  },
+  {
+    "id": "clause-4-4",
+    "clauseNumber": "4.4",
+    "clauseGroup": "Context of the Organization",
+    "clauseGroupNumber": 4,
+    "title42001": "AI management system",
+    "title27001": "Information security management system",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 90,
+    "sharedHarmonizedStructure": [
+      "Establish, implement, maintain, and continually improve the management system, including required processes and their interactions.",
+      "Leverage existing ISMS governance committee, document control, and process architecture."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Embed AI-specific processes (AI impact assessment, responsible AI lifecycle, data provenance) into the existing management system process map."
+    ],
+    "auditEvidenceTip": "Update the ISMS Management System Manual/Process Map to show AIMS workflows as integrated modules.",
+    "keyReferences": ["ISO/IEC 42001 §4.4", "ISO/IEC 27001 §4.4"]
+  },
+  {
+    "id": "clause-5-1",
+    "clauseNumber": "5.1",
+    "clauseGroup": "Leadership",
+    "clauseGroupNumber": 5,
+    "title42001": "Leadership and commitment",
+    "title27001": "Leadership and commitment",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 90,
+    "sharedHarmonizedStructure": [
+      "Top management accountability for policy, objectives, business process integration, resource allocation, and continual improvement.",
+      "Existing executive steering committee (e.g., InfoSec Steering Committee) can govern both ISMS and AIMS."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Top management commitment must explicitly encompass responsible AI development/use, trustworthiness principles, and ethical guardrails."
+    ],
+    "auditEvidenceTip": "Update your InfoSec Steering Committee Charter to an 'Information Security & AI Governance Charter' signed by executive leadership.",
+    "keyReferences": ["ISO/IEC 42001 §5.1", "ISO/IEC 27001 §5.1"]
+  },
+  {
+    "id": "clause-5-2",
+    "clauseNumber": "5.2",
+    "clauseGroup": "Leadership",
+    "clauseGroupNumber": 5,
+    "title42001": "AI policy",
+    "title27001": "Policy",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 70,
+    "sharedHarmonizedStructure": [
+      "Policy must be appropriate to the organization's purpose, set a framework for objectives, commit to satisfying requirements and continual improvement, and be documented/communicated."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Requires a dedicated AI Policy (or formally integrated IS & AI Policy) satisfying Annex A.2 (A.2.2–A.2.4).",
+      "Must articulate commitments to AI trustworthiness, human oversight, non-discrimination, transparency, and alignment with existing corporate policies (privacy, security, ethics)."
+    ],
+    "auditEvidenceTip": "Draft a concise top-level AI Policy aligned with your Information Security Policy and cross-reference Annex A.2.",
+    "keyReferences": ["ISO/IEC 42001 §5.2", "ISO/IEC 27001 §5.2", "Annex A.2"]
+  },
+  {
+    "id": "clause-5-3",
+    "clauseNumber": "5.3",
+    "clauseGroup": "Leadership",
+    "clauseGroupNumber": 5,
+    "title42001": "Roles, responsibilities and authorities",
+    "title27001": "Organizational roles, responsibilities and authorities",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 80,
+    "sharedHarmonizedStructure": [
+      "Assign and communicate responsibilities and authorities for management system conformance and performance reporting."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must designate AI-specific governance roles (e.g., AI Governance Lead, Model Risk Owner, Data Steward, Human Oversight Operator) mapped to Annex A.3.2.",
+      "Define clear authority to halt or decommission an AI system if safety, fairness, or compliance thresholds are breached."
+    ],
+    "auditEvidenceTip": "Extend your ISMS RACI matrix to cover AI lifecycle approval gates, impact assessments, and model decommissioning authority.",
+    "keyReferences": ["ISO/IEC 42001 §5.3", "ISO/IEC 27001 §5.3", "Annex A.3.2"]
+  },
+  {
+    "id": "clause-6-1-1",
+    "clauseNumber": "6.1.1",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "Actions to address risks and opportunities (General)",
+    "title27001": "Actions to address risks and opportunities (General)",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 70,
+    "sharedHarmonizedStructure": [
+      "Determine risks and opportunities based on Clauses 4.1 and 4.2 to ensure intended outcomes, prevent undesired effects, and achieve continual improvement."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must explicitly address risks and opportunities arising from AI adoption, including both organizational risks and external impacts on individuals/societies."
+    ],
+    "auditEvidenceTip": "Update your Enterprise/ISMS Risk Methodology to trigger AIMS risk analysis whenever AI use cases are proposed.",
+    "keyReferences": ["ISO/IEC 42001 §6.1.1", "ISO/IEC 27001 §6.1.1"]
+  },
+  {
+    "id": "clause-6-1-2",
+    "clauseNumber": "6.1.2",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "AI risk assessment",
+    "title27001": "Information security risk assessment",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 50,
+    "sharedHarmonizedStructure": [
+      "Establish and maintain risk criteria (risk acceptance + assessment criteria), ensure consistent, valid, and comparable results, identify risk owners, and analyze likelihood/consequences."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Critical shift: ISO 27001 centers on Confidentiality, Integrity, and Availability (CIA) of information. ISO 42001 requires evaluating AI trustworthiness dimensions (fairness, explainability, safety, robustness, transparency, accountability).",
+      "Risk assessment MUST integrate consequences to individuals, groups, and societies derived from Clause 6.1.4 (AI System Impact Assessment) and reference Annex C risk sources."
+    ],
+    "auditEvidenceTip": "Add AI Trustworthiness & Individual/Societal Harm scales to your existing Risk Assessment Criteria matrix—do not rely solely on CIA impact ratings.",
+    "keyReferences": ["ISO/IEC 42001 §6.1.2", "ISO/IEC 27001 §6.1.2", "Annex C"]
+  },
+  {
+    "id": "clause-6-1-3",
+    "clauseNumber": "6.1.3",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "AI risk treatment & Statement of Applicability (SoA)",
+    "title27001": "Information security risk treatment & Statement of Applicability (SoA)",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 60,
+    "sharedHarmonizedStructure": [
+      "Select risk treatment options, determine necessary controls, compare against Annex A, produce a Statement of Applicability (SoA) with inclusion/exclusion justifications, formulate a Risk Treatment Plan (RTP), and obtain risk owner sign-off."
+    ],
+    "aimsAdditionsAndShifts": [
+      "AIMS SoA must evaluate all 38 controls across ISO/IEC 42001 Annex A (A.2–A.10) rather than the 93 controls of ISO 27001 Annex A.",
+      "Must cross-check Annex B (implementation guidance) and Annex C (AI objectives and risk sources) so no AI-specific controls are omitted."
+    ],
+    "auditEvidenceTip": "Maintain a dedicated AIMS SoA (or dual-tab Integrated SoA) documenting applicability and implementation status for all 38 controls in 42001 Annex A.",
+    "keyReferences": ["ISO/IEC 42001 §6.1.3", "ISO/IEC 27001 §6.1.3", "Annex A", "Annex B", "Annex C"]
+  },
+  {
+    "id": "clause-6-1-4",
+    "clauseNumber": "6.1.4",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "AI system impact assessment",
+    "title27001": "No ISO/IEC 27001 equivalent",
+    "classification": "Net-New Requirement",
+    "reusePercentage": 10,
+    "sharedHarmonizedStructure": [
+      "No direct ISMS clause exists. Organizations with mature GDPR/DPIA workflows can reuse privacy impact intake patterns, but security CIA assessments do not cover this requirement."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Mandatory documented process to assess potential consequences of an AI system for individuals, groups of individuals, and societies.",
+      "Must consider intended use, reasonably foreseeable misuse, deployment context, human-AI interaction, and technical/societal impacts across the lifecycle.",
+      "Outputs feed directly into Clause 6.1.2 (Risk Assessment), Clause 8.4 (Operational Execution), and Annex A.5."
+    ],
+    "auditEvidenceTip": "Build a standardized AI System Impact Assessment (AIIA) template mandatory at AI project intake and before production release.",
+    "keyReferences": ["ISO/IEC 42001 §6.1.4", "ISO/IEC 42001 §8.4", "Annex A.5"]
+  },
+  {
+    "id": "clause-6-2",
+    "clauseNumber": "6.2",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "AI objectives and planning to achieve them",
+    "title27001": "Information security objectives and planning to achieve them",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "Establish measurable objectives consistent with the policy, monitored, communicated, updated, and supported by action plans (what, resources, who, when, evaluation)."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Objectives must cover AI trustworthiness, fairness/bias targets, model accuracy/drift SLAs, impact assessment coverage, and responsible AI training completion."
+    ],
+    "auditEvidenceTip": "Add 3–5 measurable AIMS KPIs to your quarterly ISMS Management Objectives dashboard.",
+    "keyReferences": ["ISO/IEC 42001 §6.2", "ISO/IEC 27001 §6.2"]
+  },
+  {
+    "id": "clause-6-3",
+    "clauseNumber": "6.3",
+    "clauseGroup": "Planning",
+    "clauseGroupNumber": 6,
+    "title42001": "Planning of changes",
+    "title27001": "Planning of changes",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "Changes to the management system must be carried out in a planned manner."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Explicitly govern management system changes driven by AI model retraining, foundation model version upgrades, new deployment use cases, or AI regulatory shifts."
+    ],
+    "auditEvidenceTip": "Include AI model major-version upgrades and scope expansions in your ISMS Change Advisory Board (CAB) triggers.",
+    "keyReferences": ["ISO/IEC 42001 §6.3", "ISO/IEC 27001 §6.3"]
+  },
+  {
+    "id": "clause-7-1",
+    "clauseNumber": "7.1",
+    "clauseGroup": "Support",
+    "clauseGroupNumber": 7,
+    "title42001": "Resources",
+    "title27001": "Resources",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 80,
+    "sharedHarmonizedStructure": [
+      "Determine and provide resources needed for establishing, implementing, maintaining, and continually improving the management system."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must account for AI-specific resources detailed in Annex A.4: curated datasets, ML tooling, compute/GPU capacity, bias/explainability evaluation tools, and human oversight staffing."
+    ],
+    "auditEvidenceTip": "Reference Annex A.4 resource inventories (compute, data, tooling, human oversight) during annual budget and resource planning.",
+    "keyReferences": ["ISO/IEC 42001 §7.1", "ISO/IEC 27001 §7.1", "Annex A.4"]
+  },
+  {
+    "id": "clause-7-2",
+    "clauseNumber": "7.2",
+    "clauseGroup": "Support",
+    "clauseGroupNumber": 7,
+    "title42001": "Competence",
+    "title27001": "Competence",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 80,
+    "sharedHarmonizedStructure": [
+      "Determine necessary competence, ensure personnel are competent via education/training/experience, take actions to acquire competence, and retain documented evidence."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Extend competence matrices to cover AI ethics, bias detection, data governance, model validation, prompt/AI security, and human oversight proficiency."
+    ],
+    "auditEvidenceTip": "Update HR/GRC role-based training matrices to include Responsible AI & AIMS competencies for ML engineers, product owners, and internal auditors.",
+    "keyReferences": ["ISO/IEC 42001 §7.2", "ISO/IEC 27001 §7.2", "Annex A.4.6"]
+  },
+  {
+    "id": "clause-7-3",
+    "clauseNumber": "7.3",
+    "clauseGroup": "Support",
+    "clauseGroupNumber": 7,
+    "title42001": "Awareness",
+    "title27001": "Awareness",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "Personnel doing work under the organization's control must be aware of the policy, their contribution to effectiveness, and implications of nonconformity."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Include awareness of the AI Policy, approved vs. prohibited AI tools (shadow AI prevention), intended use limits, and the internal concern reporting channel (Annex A.3.3)."
+    ],
+    "auditEvidenceTip": "Add an AI Governance & Acceptable Use module to your mandatory annual Security Awareness Training.",
+    "keyReferences": ["ISO/IEC 42001 §7.3", "ISO/IEC 27001 §7.3", "Annex A.3.3"]
+  },
+  {
+    "id": "clause-7-4",
+    "clauseNumber": "7.4",
+    "clauseGroup": "Support",
+    "clauseGroupNumber": 7,
+    "title42001": "Communication",
+    "title27001": "Communication",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 70,
+    "sharedHarmonizedStructure": [
+      "Determine internal and external communications relevant to the management system (what, when, with whom, how)."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Broadened external transparency obligations to AI users, affected individuals, and regulators (e.g., AI disclosure notices, system limitations, model cards, AI incident notifications per Annex A.8)."
+    ],
+    "auditEvidenceTip": "Extend your ISMS Communication Matrix to include AI user transparency notices and external AI incident reporting thresholds.",
+    "keyReferences": ["ISO/IEC 42001 §7.4", "ISO/IEC 27001 §7.4", "Annex A.8"]
+  },
+  {
+    "id": "clause-7-5",
+    "clauseNumber": "7.5",
+    "clauseGroup": "Support",
+    "clauseGroupNumber": 7,
+    "title42001": "Documented information",
+    "title27001": "Documented information",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 90,
+    "sharedHarmonizedStructure": [
+      "Create, update, and control documented information (identification, format, review/approval, availability, protection, retention, disposition)."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Brings new AI-specific artifacts under document control: AI System Inventory, Data Provenance Records (A.7.5), Model Cards/Technical Docs (A.6.2.7), AI Impact Assessments (6.1.4/8.4), and the AIMS SoA."
+    ],
+    "auditEvidenceTip": "Store AIMS artifacts in your existing ISMS document repository with identical versioning, approval, and retention controls.",
+    "keyReferences": ["ISO/IEC 42001 §7.5", "ISO/IEC 27001 §7.5"]
+  },
+  {
+    "id": "clause-8-1",
+    "clauseNumber": "8.1",
+    "clauseGroup": "Operation",
+    "clauseGroupNumber": 8,
+    "title42001": "Operational planning and control",
+    "title27001": "Operational planning and control",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 65,
+    "sharedHarmonizedStructure": [
+      "Plan, implement, and control processes needed to meet requirements and execute Clause 6 actions; control planned changes and externally provided processes."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Operationalize AI lifecycle gates (Annex A.6), ML data quality & provenance controls (Annex A.7), intended use restrictions (Annex A.9), and third-party AI supplier oversight (Annex A.10)."
+    ],
+    "auditEvidenceTip": "Embed AI governance stage-gates into existing SDLC / MLOps CI/CD and procurement onboarding workflows.",
+    "keyReferences": ["ISO/IEC 42001 §8.1", "ISO/IEC 27001 §8.1", "Annex A.6–A.10"]
+  },
+  {
+    "id": "clause-8-2",
+    "clauseNumber": "8.2",
+    "clauseGroup": "Operation",
+    "clauseGroupNumber": 8,
+    "title42001": "AI risk assessment (Execution)",
+    "title27001": "Information security risk assessment (Execution)",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 60,
+    "sharedHarmonizedStructure": [
+      "Perform risk assessments at planned intervals or when significant changes are proposed or occur, retaining documented information."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Re-assessment triggers must cover AI-specific shifts: dataset drift, model retraining, prompt/architecture updates, third-party model deprecation, or expansion to new user demographics."
+    ],
+    "auditEvidenceTip": "Configure automated MLOps alerts or quarterly checkpoints to trigger Clause 8.2 AI risk re-evaluations.",
+    "keyReferences": ["ISO/IEC 42001 §8.2", "ISO/IEC 27001 §8.2"]
+  },
+  {
+    "id": "clause-8-3",
+    "clauseNumber": "8.3",
+    "clauseGroup": "Operation",
+    "clauseGroupNumber": 8,
+    "title42001": "AI risk treatment (Execution)",
+    "title27001": "Information security risk treatment (Execution)",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 65,
+    "sharedHarmonizedStructure": [
+      "Implement the Risk Treatment Plan and retain documented evidence of treatment effectiveness."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Operational controls expand beyond security patching/IAM to include guardrails, bias mitigation techniques, red-teaming, human-in-the-loop review, and circuit-breaker/fallback procedures."
+    ],
+    "auditEvidenceTip": "Track technical AI safeguards (guardrails, human oversight SLAs, bias thresholds) alongside cybersecurity remediations in your GRC risk register.",
+    "keyReferences": ["ISO/IEC 42001 §8.3", "ISO/IEC 27001 §8.3"]
+  },
+  {
+    "id": "clause-8-4",
+    "clauseNumber": "8.4",
+    "clauseGroup": "Operation",
+    "clauseGroupNumber": 8,
+    "title42001": "AI system impact assessment (Execution)",
+    "title27001": "No ISO/IEC 27001 equivalent",
+    "classification": "Net-New Requirement",
+    "reusePercentage": 5,
+    "sharedHarmonizedStructure": [
+      "No ISO/IEC 27001 counterpart exists (27001 Clause 8 concludes at 8.3)."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Mandatory operational execution of the AI System Impact Assessment process (defined in 6.1.4) at planned intervals and prior to significant AI deployments or changes.",
+      "Must retain documented evidence of individual, group, and societal impact findings, mitigations, and stakeholder sign-offs."
+    ],
+    "auditEvidenceTip": "Auditors will sample production AI systems to verify an executed, signed AIIA exists prior to go-live and after major model changes.",
+    "keyReferences": ["ISO/IEC 42001 §8.4", "ISO/IEC 42001 §6.1.4", "Annex A.5"]
+  },
+  {
+    "id": "clause-9-1",
+    "clauseNumber": "9.1",
+    "clauseGroup": "Performance Evaluation",
+    "clauseGroupNumber": 9,
+    "title42001": "Monitoring, measurement, analysis and evaluation",
+    "title27001": "Monitoring, measurement, analysis and evaluation",
+    "classification": "Moderate Adaptation",
+    "reusePercentage": 65,
+    "sharedHarmonizedStructure": [
+      "Determine what needs to be monitored/measured, methods, timing, who analyzes/evaluates, and retain documented evidence."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Must monitor AI operational metrics beyond uptime/security events: model drift, accuracy degradation, fairness/disparity ratios, hallucination/safety incident rates, and human override frequency."
+    ],
+    "auditEvidenceTip": "Add AI performance & trustworthiness metrics (drift, bias, fallback triggers) to your existing ISMS KPI/KRI monitoring catalog.",
+    "keyReferences": ["ISO/IEC 42001 §9.1", "ISO/IEC 27001 §9.1", "Annex A.6.2.6"]
+  },
+  {
+    "id": "clause-9-2",
+    "clauseNumber": "9.2",
+    "clauseGroup": "Performance Evaluation",
+    "clauseGroupNumber": 9,
+    "title42001": "Internal audit",
+    "title27001": "Internal audit",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "Conduct internal audits at planned intervals; maintain an audit programme; ensure auditor objectivity and competence; report findings to management."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Internal audit programme must cover 42001 clauses (including 6.1.4/8.4 impact assessments) and Annex A.2–A.10 controls.",
+      "Internal auditors need demonstrable AI governance literacy (can be achieved via combined ISMS+AIMS integrated audit teams)."
+    ],
+    "auditEvidenceTip": "Combine ISMS and AIMS internal audits into one integrated annual audit plan to minimize audit fatigue.",
+    "keyReferences": ["ISO/IEC 42001 §9.2", "ISO/IEC 27001 §9.2"]
+  },
+  {
+    "id": "clause-9-3",
+    "clauseNumber": "9.3",
+    "clauseGroup": "Performance Evaluation",
+    "clauseGroupNumber": 9,
+    "title42001": "Management review",
+    "title27001": "Management review",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 90,
+    "sharedHarmonizedStructure": [
+      "Top management reviews management system suitability, adequacy, and effectiveness at planned intervals using standardized Harmonized Structure inputs and outputs."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Management review agenda must add AI-specific inputs: results of AI Impact Assessments, AI incident/concern reports (A.3.3), model drift/performance trends, and changing AI legal requirements."
+    ],
+    "auditEvidenceTip": "Expand your existing ISMS Management Review slide deck template with a dedicated 'AI Governance & Impact Review' section.",
+    "keyReferences": ["ISO/IEC 42001 §9.3", "ISO/IEC 27001 §9.3"]
+  },
+  {
+    "id": "clause-10-1",
+    "clauseNumber": "10.1",
+    "clauseGroup": "Improvement",
+    "clauseGroupNumber": 10,
+    "title42001": "Continual improvement",
+    "title27001": "Continual improvement",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 90,
+    "sharedHarmonizedStructure": [
+      "Continually improve the suitability, adequacy, and effectiveness of the management system."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Incorporate learnings from post-deployment AI monitoring, affected user feedback, and evolving AI safety/trustworthiness standards."
+    ],
+    "auditEvidenceTip": "Log AIMS process enhancements in your unified ISMS Continual Improvement Register.",
+    "keyReferences": ["ISO/IEC 42001 §10.1", "ISO/IEC 27001 §10.1"]
+  },
+  {
+    "id": "clause-10-2",
+    "clauseNumber": "10.2",
+    "clauseGroup": "Improvement",
+    "clauseGroupNumber": 10,
+    "title42001": "Nonconformity and corrective action",
+    "title27001": "Nonconformity and corrective action",
+    "classification": "High Reuse (80%+)",
+    "reusePercentage": 85,
+    "sharedHarmonizedStructure": [
+      "React to nonconformities, control/correct them, deal with consequences, evaluate root causes, implement corrective actions, review effectiveness, and update risks/opportunities."
+    ],
+    "aimsAdditionsAndShifts": [
+      "Nonconformity scope expands to AI-specific failures: discriminatory outputs, unapproved AI deployments (shadow AI), failed human oversight, or breached model drift thresholds."
+    ],
+    "auditEvidenceTip": "Use your existing CAPA / corrective action ticketing workflow, adding an 'AI System / Model ID' tag for traceability.",
+    "keyReferences": ["ISO/IEC 42001 §10.2", "ISO/IEC 27001 §10.2"]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "shift-1",
+    "shiftNumber": 1,
+    "title": "Security Triad → Multi-Dimensional AI Trustworthiness",
+    "fromIsm": {
+      "label": "CIA Triad",
+      "subtitle": "ISO/IEC 27001:2022 Core Risk Lens",
+      "pillars": ["Confidentiality", "Integrity", "Availability"],
+      "description": "Traditional ISMS controls protect information assets from unauthorized disclosure, tampering, and disruption. A system that is confidential, intact, and available is considered secure."
+    },
+    "toAims": {
+      "label": "AI Trustworthiness",
+      "subtitle": "ISO/IEC 42001:2023 + ISO/IEC TR 24028",
+      "pillars": ["Fairness", "Transparency", "Explainability", "Safety", "Robustness", "Privacy", "Accountability"],
+      "description": "An AI system can have zero cybersecurity vulnerabilities yet still cause catastrophic harm through biased predictions, opaque decisions, hallucinations, or unsafe physical/automated actions."
+    },
+    "clauseAndControlRefs": ["Clause 6.1.2", "Clause 6.1.4", "Annex A.5", "Annex A.6.1.2", "Annex C"],
+    "whyItMatters": "CISOs and GRC teams cannot reuse a pure CIA risk matrix for AI. Risk scoring must evaluate trustworthiness properties alongside security.",
+    "practicalExample": "A credit-scoring ML model hosted in a hardened, encrypted VPC passes every 27001 control—but disproportionately denies loans to a protected demographic due to proxy features in historical training data.",
+    "auditorFocus": "Auditors check whether your risk assessment criteria explicitly evaluate fairness, explainability, robustness, and safety—not just CIA."
+  },
+  {
+    "id": "shift-2",
+    "shiftNumber": 2,
+    "title": "Deterministic Code → Continuous Learning & Drift",
+    "fromIsm": {
+      "label": "Static Software",
+      "subtitle": "Deterministic SDLC & Patching",
+      "pillars": ["Versioned Releases", "Vulnerability Scanning", "Static Change Control"],
+      "description": "Classical software behaves predictably given fixed inputs until code is patched or reconfigured. Monitoring focuses on uptime, CVEs, and intrusion detection."
+    },
+    "toAims": {
+      "label": "Continuous Learning & Drift",
+      "subtitle": "Probabilistic Models & Dynamic Environments",
+      "pillars": ["Data & Concept Drift", "Continuous Validation", "Retraining Governance", "Circuit Breakers"],
+      "description": "AI systems are probabilistic and degrade silently when real-world distributions shift, when models are fine-tuned, or when prompt/retrieval contexts evolve."
+    },
+    "clauseAndControlRefs": ["Clause 8.2", "Clause 9.1", "Annex A.6.2.4", "Annex A.6.2.6"],
+    "whyItMatters": "Approving an AI system once at go-live is insufficient. Post-deployment monitoring must track statistical performance, drift thresholds, and automated fallback triggers.",
+    "practicalExample": "A fraud-detection model deployed with 96% precision degrades to 71% over six months as fraud patterns shift, causing mass false-positive account lockouts without triggering any cybersecurity alert.",
+    "auditorFocus": "Auditors inspect A.6.2.6 telemetry dashboards, defined drift thresholds, retraining approval gates, and human override procedures."
+  },
+  {
+    "id": "shift-3",
+    "shiftNumber": 3,
+    "title": "Asset Inventory → Data Provenance & ML Quality",
+    "fromIsm": {
+      "label": "Asset Security",
+      "subtitle": "Classification & Access Control (5.9, 5.12)",
+      "pillars": ["Asset Ownership", "Encryption & DLP", "Retention & Disposal"],
+      "description": "ISO 27001 protects data as an information asset—controlling who can read, modify, or delete databases regardless of statistical bias or lineage."
+    },
+    "toAims": {
+      "label": "Data Provenance & Quality for ML",
+      "subtitle": "Lineage, Representativeness & Consent (A.7)",
+      "pillars": ["Data Provenance (A.7.5)", "Representativeness (A.7.4)", "Labeling Integrity", "IP & Licensing"],
+      "description": "In AI, data is the logic. ISO 42001 requires end-to-end provenance tracking, bias/representativeness verification, lawful acquisition rights, and documentation of preprocessing transformations."
+    },
+    "clauseAndControlRefs": ["Annex A.4.3", "Annex A.7.2", "Annex A.7.3", "Annex A.7.4", "Annex A.7.5", "Annex A.7.6"],
+    "whyItMatters": "Encrypted, access-controlled datasets can still produce flawed or unlawful AI models if training data is unverified, scraped without rights, poisoned, or unrepresentative.",
+    "practicalExample": "An enterprise fine-tunes a support assistant on internal ticket archives without tracking dataset provenance (A.7.5) or stripping stale/biased resolution templates (A.7.4/A.7.6).",
+    "auditorFocus": "Auditors trace a production model back to exact dataset versions, acquisition permissions, quality checks, and preprocessing logs."
+  },
+  {
+    "id": "shift-4",
+    "shiftNumber": 4,
+    "title": "Enterprise Risk → Individual & Societal Impact Assessment",
+    "fromIsm": {
+      "label": "Organizational Risk",
+      "subtitle": "Business, Financial & Legal Impact",
+      "pillars": ["Revenue & Reputation", "Regulatory Fines", "Operational Continuity"],
+      "description": "ISMS risk management asks: 'What harm could occur to our organization if this asset is compromised?'"
+    },
+    "toAims": {
+      "label": "Individual & Societal Impact",
+      "subtitle": "Mandatory AI System Impact Assessment (6.1.4, 8.4, A.5)",
+      "pillars": ["Fundamental Rights", "Individual Well-being", "Group Equity", "Societal & Environmental Harm"],
+      "description": "ISO 42001 flips the lens outward: organizations must formally assess how an AI system could harm individuals, marginalized groups, or broader society—even when the enterprise itself profits."
+    },
+    "clauseAndControlRefs": ["Clause 4.2", "Clause 6.1.4", "Clause 8.4", "Annex A.5.2–A.5.5"],
+    "whyItMatters": "Clauses 6.1.4 and 8.4 are completely net-new mandatory requirements in ISO 42001 with no counterpart in ISO 27001.",
+    "practicalExample": "An automated resume-screening system lowers HR operating costs (positive enterprise ROI) but systematically penalizes employment gaps, harming qualified candidates (individual/group impact).",
+    "auditorFocus": "Auditors examine documented AI System Impact Assessments (A.5.3) for each AI system, verifying evaluation of foreseeable misuse and human-rights/societal dimensions."
+  },
+  {
+    "id": "shift-5",
+    "shiftNumber": 5,
+    "title": "IT Vendor Management → Shared AI Life Cycle Accountability",
+    "fromIsm": {
+      "label": "IT Vendor Risk",
+      "subtitle": "Supplier Security Reviews (5.19–5.22)",
+      "pillars": ["SOC 2 / ISO 27001 Certs", "DPAs & SLAs", "Uptime & Breach Notice"],
+      "description": "Traditional TPRM evaluates whether a SaaS or cloud vendor protects your data confidentiality and meets uptime SLAs."
+    },
+    "toAims": {
+      "label": "Shared AI Life Cycle Accountability",
+      "subtitle": "Ecosystem Role Allocation (A.10, Clause 4.1)",
+      "pillars": ["Role Clarity (Provider vs. Customer)", "Model Cards & Limits", "Downstream Intended Use", "Upstream GPAI Transparency"],
+      "description": "AI supply chains involve foundation model providers, fine-tuners, data brokers, and deployers. Accountability cannot be outsourced—roles, intended use limits, and incident reporting must be contractually allocated across the value chain."
+    },
+    "clauseAndControlRefs": ["Clause 4.1", "Annex A.8.2", "Annex A.9.4", "Annex A.10.2", "Annex A.10.3", "Annex A.10.4"],
+    "whyItMatters": "Buying a third-party LLM API or embedding an AI vendor tool does not transfer your AIMS compliance obligations; you remain accountable for deployment context and downstream customer disclosures.",
+    "practicalExample": "A healthcare clinic integrates a third-party AI triage widget without contractual clarity on model update notifications (A.10.3) or patient disclosure requirements (A.10.4 / A.8.2).",
+    "auditorFocus": "Auditors verify documented role allocation (A.10.2), supplier AI trustworthiness due diligence (A.10.3), and transparent information provided to downstream customers (A.10.4)."
+  }
+]
